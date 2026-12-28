@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1222">
+  <title>Email Warmup Planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/audience.js"></script>
+  <script defer src="js/volume.js"></script>
+  <script defer src="js/creative.js"></script>
+  <script defer src="js/suppression.js"></script>
+  <script defer src="js/engine.js"></script>
+  <script defer src="js/exports.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" data-icon="mail"></span>
+      <span>Email Warmup Planner</span>
+    </div>
+    <nav aria-label="Planner tools">
+      <button id="library-button" class="button quiet" type="button"><span data-icon="settings"></span> Segment library</button>
+      <button id="saved-button" class="button secondary" type="button"><span data-icon="folder"></span> Saved plans</button>
+    </nav>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar">
+      <div class="sidebar-label">PLAN BUILDER</div>
+      <nav id="steps" aria-label="Plan steps"></nav>
+      <div class="sample-card">
+        <span class="tile-icon" data-icon="flask"></span>
+        <strong>Try a sample plan</strong>
+        <p>Explore the Mailscoring reference with prefilled inputs.</p>
+        <button id="sample-button" class="button text-button" type="button">Load sample data <span data-icon="arrow"></span></button>
+      </div>
+    </aside>
+    <main id="main" class="main">
+      <div id="page"></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
